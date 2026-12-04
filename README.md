@@ -1,0 +1,2 @@
+# inplug-releases
+Установщики INPLUG
